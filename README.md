@@ -2,7 +2,7 @@
 
 ### [3R Harness](https://github.com/cypher256/3r-harness)
 
-One company's AI builds the software. AI from other companies reviews it. A methodology for developing with AI.
+One AI builds the software. AI from other providers reviews it. A methodology for developing with AI.
 
 ### [Pleiades](https://willbrains.jp/)
 
