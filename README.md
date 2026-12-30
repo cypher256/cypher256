@@ -6,7 +6,7 @@ One AI builds the software. AI from other providers reviews it. A methodology fo
 
 ### [Markblink](https://github.com/cypher256/markblink)
 
-A Markdown viewer for Chrome. It opens files in a blink, and your documents stay on your device.
+A Markdown viewer for Chrome. It opens files in a blink, and your documents stay on your device. [Get it from the Chrome Web Store](https://chromewebstore.google.com/detail/gedabfjogljejpplkeimpjnlmmdphkil).
 
 ### [Pleiades](https://willbrains.jp/)
 
