@@ -4,6 +4,10 @@
 
 One AI builds the software. AI from other providers reviews it. A methodology for developing with AI.
 
+### [Markblink](https://github.com/cypher256/markblink)
+
+A Markdown viewer for Chrome. It opens files in a blink, and your documents stay on your device.
+
 ### [Pleiades](https://willbrains.jp/)
 
 The Japanese localization of Eclipse. I'm the author, and I also make these for Java developers:
